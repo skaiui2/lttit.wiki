@@ -1,6 +1,5 @@
 Welcome to the lttit wiki!
 
----
 
 # **Introduction**
 
@@ -17,7 +16,6 @@ To achieve this, I built LTTit.
 This project is not an experiment or a toy.  
 It is an exploration into what a distributed operating system could be.
 
----
 
 # **Project Structure**
 
@@ -51,7 +49,6 @@ The structure is as follows:
 └─vim                A lightweight text editor
 ```
 
----
 
 # **Design Philosophy**
 
@@ -84,7 +81,6 @@ Therefore, a communication protocol only needs to guarantee:
 1. Deliver data intact  
 2. Deliver it as fast as possible  
 
----
 
 ## **Radical Distribution**
 
@@ -128,7 +124,6 @@ All nodes register their resources to a designated **leader**, which maintains t
 This level of distribution would be disastrous for a general-purpose OS,  
 but in embedded systems with stable internal networks, it becomes practical and powerful.
 
----
 
 ## **Dynamic Modification**
 
@@ -161,7 +156,6 @@ Examples:
 
 No reboot, no reflashing.
 
----
 
 ## **Everything Is a File**
 
@@ -177,7 +171,6 @@ Each node registers its own devices.
 
 This abstraction mirrors **Plan 9**, which also treats the entire system as a file hierarchy.
 
----
 
 ## **Microkernel**
 
@@ -186,7 +179,6 @@ LTTIT naturally adopts a microkernel architecture.
 A microkernel is not “simple”—  
 it is *minimal*, leaving space for extensibility.
 
----
 
 ## **All Interactions Are Message Passing**
 
@@ -199,7 +191,6 @@ Every component and module communicates via messages.
 Programs are compositions of interacting modules.  
 The distributed bus is the fabric that connects them.
 
----
 
 # **Realizing the Philosophy**
 
@@ -228,7 +219,6 @@ All resources are organized into a global prefix tree:
 ├─cluster   Global node tree
 ```
 
----
 
 ## **Leader and Members**
 
@@ -252,7 +242,6 @@ struct vfs_ops {
 };
 ```
 
----
 
 # **Dynamic Programming and Safety**
 
@@ -271,7 +260,6 @@ Thus:
 - The VM enforces strict instruction rules  
 - All programs are verified before execution  
 
----
 
 # **Microkernel Design**
 
@@ -290,7 +278,6 @@ The microkernel provides:
 - Interrupt handling  
 - Semaphores, mutexes, and other IPC primitives  
 
----
 
 # **Communication Stack (CSC)**
 
