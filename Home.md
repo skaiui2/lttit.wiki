@@ -34,7 +34,7 @@ The structure is as follows:
 │  │  └─ir           Intermediate representation
 │  └─vm              
 │      └─bpf         BPF virtual machine
-├─cluster            Global node tree
+├─world              Global node tree
 ├─CSC                Distributed communication stack
 │  ├─ccnet           Routing protocol
 │  ├─ccrpc           Remote procedure call protocol
