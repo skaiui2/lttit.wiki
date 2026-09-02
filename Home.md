@@ -45,7 +45,6 @@ The structure is as follows:
 ├─RTOS               Real-time microkernel
 ├─shell              Interactive shell
 ├─TcpIp              TCP/IP protocol stack
-├─vfs                Virtual file system
 └─vim                A lightweight text editor
 ```
 
